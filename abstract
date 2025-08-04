@@ -1,0 +1,19 @@
+
+from abc import ABC, abstractmethod
+class person():
+    def __init__(self, name, age):
+        self.name = name
+        self._age=age
+    @abstractmethod    
+    def display(self):
+        print(f"Name: {self.name}\nage: {self.age}")
+class student(person):
+    def __init__(self, name, age, grade):
+        super().__init__(name, age)
+        self.__grade=grade
+    def display(self):
+        super().display()
+        print(f"Grade:{self.grade}")
+a=student("gowtham",17,"A")
+a.display()     
+    

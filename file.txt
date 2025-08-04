@@ -1,0 +1,8 @@
+name:s.gowtham
+age:17
+email:@gowthamgmail.com
+address:5\55 street
+gender:0
+course:0
+course:0
+country:.!frame2.!combobox

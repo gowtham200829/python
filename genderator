@@ -1,0 +1,6 @@
+def gowtham():
+    for i in range(11):
+        yield(i)
+b=gowtham()
+for j in b:
+    print(j)
